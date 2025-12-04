@@ -1,0 +1,12 @@
+name: data1
+title: data1
+username: balkew
+account: balkew
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16235717
+bundleId: 11272224
+url: https://balkew.shinyapps.io/data1/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
